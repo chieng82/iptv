@@ -1219,3 +1219,5 @@ https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/in
 https://freem3u.xyz/api/live/play.m3u8?vid=215
 #EXTINF:-1 tvg-id="Al Jazeera English" tvg-name="Al Jazeera English" group-title="港澳台",Al Jazeera English
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="CNBC Asia" tvg-name="CNBC Asia" group-title="港澳台",CNBC Asia
+https://freem3u.xyz/api/live/play.m3u8?vid=9855
