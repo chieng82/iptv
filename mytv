@@ -1221,3 +1221,5 @@ https://freem3u.xyz/api/live/play.m3u8?vid=215
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 tvg-id="CNBC Asia" tvg-name="CNBC Asia" group-title="港澳台",CNBC Asia
 https://freem3u.xyz/api/live/play.m3u8?vid=9855
+#EXTINF:-1 tvg-id="CGTN" tvg-name="CGTN" group-title="港澳台",CGTN
+https://0472.org/hls/cgtn.m3u8
